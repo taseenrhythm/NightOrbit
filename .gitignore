@@ -1,10 +1,12 @@
 .gradle/
 .idea/
-local.properties
 **/build/
+local.properties
 *.iml
 *.jks
 *.keystore
-test-focus.png
-test-insights.png
-__pycache__/
+keystore.properties
+.env
+*.apk
+*.aab
+nightorbit-backup.json
